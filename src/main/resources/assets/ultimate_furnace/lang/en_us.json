@@ -27,8 +27,5 @@
   "tooltip.ultimate_furnace.gui.level": "Furnace Level: %s / %s",
   "tooltip.ultimate_furnace.gui.level_max": "Furnace Level: %s / %s (MAX)",
   "tooltip.ultimate_furnace.gui.next_level": "Next Level: %s / %s smelts",
-  "tooltip.ultimate_furnace.gui.total_smelted": "Total Smelted: %s items",
-
-  "painting.ultimate_furnace.crestfall.title": "Crestfall",
-  "painting.ultimate_furnace.crestfall.author": "Crepsman with AI"
+  "tooltip.ultimate_furnace.gui.total_smelted": "Total Smelted: %s items"
 }
