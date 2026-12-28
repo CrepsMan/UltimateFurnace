@@ -27,8 +27,5 @@
   "tooltip.ultimate_furnace.gui.level": "熔爐等級：%s / %s",
   "tooltip.ultimate_furnace.gui.level_max": "熔爐等級：%s / %s（上限）",
   "tooltip.ultimate_furnace.gui.next_level": "下一等級：已燒煉 %s / %s 次",
-  "tooltip.ultimate_furnace.gui.total_smelted": "累計燒煉：%s 個物品",
-
-  "painting.ultimate_furnace.crestfall.title": "Crestfall",
-  "painting.ultimate_furnace.crestfall.author": "Crepsman 與 AI"
+  "tooltip.ultimate_furnace.gui.total_smelted": "累計燒煉：%s 個物品"
 }
